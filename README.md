@@ -7,7 +7,7 @@ Built for the 10Alytics Global Hackathon 2026, Track 1: Health (Matched Team 339
 
 [Read the full case study](https://deleisofficial.github.io/health-system-recovery.html)
 
-![Page 1: acute care](images-health-page1-acute-care.png)
+![Page 1: acute care](images/images-health-page1-acute-care.png)
 
 ## Business question
 
