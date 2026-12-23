@@ -65,14 +65,6 @@ These are associations, not proven causes. The data cannot show what Germany and
 - Cardiovascular, cancer and mortality are crude all-age rates. Diabetes is age-adjusted.
 - The dataset has no direct waste, supply or environmental columns, so efficiency is shown through proxies such as length of stay and readmission.
 
-## Files
-
-```
-.
-├── README.md
-├── images/                 report page screenshots
-└── health-system-report.pbix   (add your Power BI file here)
-```
 
 ## Author
 
