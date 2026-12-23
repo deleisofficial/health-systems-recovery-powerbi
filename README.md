@@ -3,15 +3,15 @@
 A four-page Power BI report on capacity, recovery and workforce strain across 32 countries, 2018 to 2024.
 Built for the 10Alytics Global Hackathon 2026, Track 1: Health (Matched Team 339).
 
-> **Synthetic data.** The dataset was simulated for the challenge. Country names and reference attributes are real, but every performance, workforce and spending figure is simulated. Do not cite these numbers as real-world evidence.
+> **Synthetic data.** The dataset was simulated for the challenge. Country names and reference attributes are real, but all performance, workforce, and spending figures are simulated. Do not cite these numbers as real-world evidence.
 
 [Read the full case study](https://deleisofficial.github.io/health-system-recovery.html)
 
-![Page 1: acute care](images/health-page1-acute-care.png)
+![Page 1: acute care](images-health-page1-acute-care.png)
 
 ## Business question
 
-A regional health authority board asked: how did health systems absorb the pandemic shock, and which of them recovered?
+A regional health authority board asked: How did health systems absorb the pandemic shock, and which recovered?
 
 ## Data
 
